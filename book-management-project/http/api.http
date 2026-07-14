@@ -1,0 +1,22 @@
+### Create Book Request
+POST http://localhost:8080/api/books
+Content-Type: multipart/form-data; boundary=WebAppBoundary
+
+--WebAppBoundary
+Content-Disposition: form-data; name="title"
+
+The Great Gatsby
+--WebAppBoundary
+Content-Disposition: form-data; name="author"
+
+F. Scott Fitzgerald
+--WebAppBoundary
+Content-Disposition: form-data; name="stock"
+
+10
+--WebAppBoundary
+Content-Disposition: form-data; name="coverImage"; filename="gatsby.jpg"
+Content-Type: image/jpeg
+
+< C:\Users\DELL\OneDrive\Pictures\Saved Pictures\bt.jpeg
+--WebAppBoundary--
